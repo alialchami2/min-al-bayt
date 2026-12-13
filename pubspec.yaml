@@ -1,0 +1,50 @@
+name: damascus_food
+description: Arabic buyer's kitchen page for a Damascus home-cooking marketplace.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.3.2
+  dio: ^5.11.1
+  crypto: ^3.0.8
+  go_router: ^18.1.4
+  intl: ^0.20.3
+  share_plus: ^13.3.1
+  flutter_svg: ^2.5.1
+  flutter_secure_storage: ^11.2.0
+  url_launcher: ^6.3.2
+  web: ^1.1.2
+  geolocator: ^14.2.0
+  google_maps_flutter: ^2.20.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
+    - assets/categories/
+    - assets/fonts/Zain-OFL.txt
+    - assets/icons/
+    - assets/kitchen/
+  fonts:
+    - family: Zain
+      fonts:
+        - asset: assets/fonts/Zain-Regular.ttf
+        - asset: assets/fonts/Zain-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Zain-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Zain-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Zain-Black.ttf
+          weight: 900
